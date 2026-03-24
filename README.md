@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Osama
 
-<!--
-**oalhadad80-jpg/oalhadad80-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Project and Engineering Manager specialized in steel fabrication and oil & gas projects.
 
-Here are some ideas to get you started:
+## Core Expertise
+- API 650 Storage Tanks
+- Steel Structures Fabrication
+- Industrial Systems and Equipment
+- Project Planning and Control
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Automation using n8n and AI Agents
+- Smart Project Monitoring Systems
+- Industrial Data Analysis
+
+## Key Projects
+- 500,000 BBL Crude Oil Tank – Sidra Port
+- Steel Structure Works – TGG Project
+- AI-based Workflow for Project Reporting
+
+## Tools & Technologies
+- Primavera P6
+- Excel and Power BI
+- Python
+- n8n
+- OpenClaw
+
+## Location
+Benghazi, Libya
